@@ -77,6 +77,7 @@ A 2-player competitive game built using **Unity & C#**. The project focuses on l
 ---
 
 ## 🐈 Spot the Cat(s)
+meow meow
 
 ### 📝 Game Description
 A hidden object game where players must find cats within various scenes. This project highlights advanced architectural patterns in Unity, specifically utilizing a **custom Node System** built with **C# Inheritance** to manage game flow, audio, and visual transitions.
